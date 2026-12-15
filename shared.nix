@@ -21,7 +21,6 @@ in
     pkgs.inkscape
     pkgs.isabelle
     pkgs.jre_headless # for kotlin-language-server
-    pkgs.keymapp
     pkgs.man-pages
     pkgs.nixd
     pkgs.nixfmt
@@ -62,6 +61,7 @@ in
   ]
   ++ lib.optionals (!ciSafe) [
     pkgs.drawio
+    pkgs.keymapp
     pkgs.zotero
   ];
 
