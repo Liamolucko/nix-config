@@ -20,6 +20,7 @@ in
       "docnav"
       "drawio"
       "firefox-esr-140-bin-unwrapped"
+      "keymapp"
       "obsidian"
       "rgp"
       "steam"

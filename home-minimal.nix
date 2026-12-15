@@ -64,6 +64,7 @@
       push.autoSetupRemote = true;
       merge.autoStash = true;
       rebase.autoStash = true;
+      init.defaultBranch = "main";
     };
   };
   programs.gh.enable = true;

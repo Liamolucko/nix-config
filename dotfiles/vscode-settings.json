@@ -28,5 +28,8 @@
     "editor.formatOnSave": false
   },
   "files.trimTrailingWhitespace": true,
-  "notebook.output.textLineLimit": 1000
+  "notebook.output.textLineLimit": 1000,
+  "dafny.dafnyServerArguments": [
+    "--standard-libraries"
+  ]
 }
